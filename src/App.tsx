@@ -4,7 +4,7 @@ function App() {
   const [redirects, setRedirects] = useState<{ [key: string]: string }>({});
 
   useEffect(() => {
-    fetch("https://docs.google.com/spreadsheets/d/e/2PACX-1vSj0nm6f5ZVOea9owlKNj_IunOKh_x3qZqHi9NjhNnE2_n525HIWZgMfxlUrYaPxRYmTALM4FWboMjJ/pub?gid=0&single=true&output=csv")
+    fetch("https://docs.google.com/spreadsheets/d/e/2PACX-1vQzwkyZLjMCjLdBpoJ0Wu3dQU4OqWTLemz2Yl47CKFnbFHnVzInZLXQw71tByhVYSJfy3-3dAx15hE4/pub?gid=0&single=true&output=csv")
       .then(res => res.text())
       .then(text => {
         const lines = text.split("\n");
